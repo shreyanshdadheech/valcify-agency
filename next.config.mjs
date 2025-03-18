@@ -9,7 +9,9 @@ const nextConfig = {
             },
         ],
     },
-    trailingSlash: true,
+    trailingSlash: false,
+    distDir: '.next',
+    poweredByHeader: false,
 };
 
 export default nextConfig;
