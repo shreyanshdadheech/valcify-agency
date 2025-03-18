@@ -28,15 +28,15 @@ const Page = () => {
           >
             <Link className="flex items-center gap-2 bg-[#262626] px-4 py-3 rounded-md hover:bg-[#161616] max-md:w-full max-md:justify-center max-md:py-5" href={'/'}>
               <Image className="h-3 w-auto max-md:h-5" alt="mail" height={100} width={100} src={'/mail.png'}></Image>
-              <div className="hover:brightness-200 hover:text-white text-[#E6E6E6] font-light">hellow@suqareup.com</div>
+              <div className="hover:brightness-200 hover:text-white text-[#E6E6E6] font-light">info@valcify.com</div>
             </Link>
             <Link className="flex items-center gap-2 bg-[#262626] px-4 py-3 rounded-md hover:bg-[#161616] max-md:w-full max-md:justify-center max-md:py-5" href={'/'}>
               <Image className="h-4 w-auto max-md:h-6" alt="call" height={100} width={100} src={'/call.png'}></Image>
-              <div className="hover:brightness-200 hover:text-white text-[#E6E6E6] font-light">+14 0919454776</div>
+              <div className="hover:brightness-200 hover:text-white text-[#E6E6E6] font-light">+91 7877712149</div>
             </Link>
             <Link className="flex items-center gap-2 bg-[#262626] px-4 py-3 rounded-md hover:bg-[#161616] max-md:w-full max-md:justify-center max-md:py-5" href={'/'}>
               <Image className="h-4 w-auto max-md:h-6" alt="location" height={100} width={100} src={'/location.png'}></Image>
-              <div className="hover:brightness-200 hover:text-white text-[#E6E6E6] font-light">Usa San-Fransisco.</div>
+              <div className="hover:brightness-200 hover:text-white text-[#E6E6E6] font-light">India Mumbai</div>
             </Link>
           </div>
           <div className='border border-[#262626]'>

@@ -11,24 +11,30 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
     }
 
-    // Store lead in a database (e.g., Supabase, Firebase, PostgreSQL)
-    // Example: await saveLeadToDatabase({ name, email, message, budget, services });
+    // Optional: Save the lead to your database here (e.g., Supabase, Firebase)
 
-    // Sending email notification
-    const data = await resend.emails.send({
-      from: "Valcify <leads@valcify.com>",
-      to: ["contact.valcify@gmail.com"], // Replace with your email
-      subject: `🔥 New Lead: ${name} - ${budget ? `$${budget}` : "No Budget Provided"}`,
-      html: `
-        <h2>New Lead Received</h2>
+    // Prepare email details
+    const emailSubject = `🔥 New Lead: ${name} - ${budget ? `$${budget}` : "No Budget Provided"}`;
+    const emailHtml = `
+      <div style="font-family: Arial, sans-serif; background-color: #f9f9f9; padding: 20px;">
+        <h2 style="color: #333;">New Lead Received</h2>
         <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Email:</strong> <a href="mailto:${email}">${email}</a></p>
+        <p><strong>Email:</strong> <a href="mailto:${email}" style="color: #1a73e8;">${email}</a></p>
         <p><strong>Budget:</strong> ${budget ? `$${budget}` : "Not Provided"}</p>
         <p><strong>Services Interested In:</strong> ${services?.length ? services.join(", ") : "Not Specified"}</p>
         <p><strong>Message:</strong> ${message}</p>
         <br>
-        <p><i>Respond quickly to close the deal!</i></p>
-      `,
+        <p style="color: #555;"><i>Respond quickly to close the deal!</i></p>
+      </div>
+    `;
+
+    // Send email using Resend with CC for internal team
+    const data = await resend.emails.send({
+      from: "Valcify <leads@valcify.com>",
+      to: ["contact.valcify@gmail.com"],
+      cc: ["debrajm2204@gmail.com", "shreyanshdadheech@gmail.com"],
+      subject: emailSubject,
+      html: emailHtml,
     });
 
     return NextResponse.json({ success: true, message: "Lead captured successfully!", data });
