@@ -205,22 +205,18 @@ export default function Home() {
               transition: "5s",
             }}
           >
-
-            <div className='w-1/2 flex flex-col gap-8 justify-center px-14 py-16 border border-[#262626] max-md:w-full max-md:px-5 max-md:py-10'>
-              <div className='text-2xl text-[#D8FF99] max-md:text-lg'>Valcify has been Instrumental in Transforming our Online Presence. </div>
-              <div className='text-[#E6E6E6] text-base font-light'>Their team&apos;s expertise in web development and design resulted in a visually stunning and user-friendly e-commerce platform. Our online sales have skyrocketed, and we couldn&apos;t be happier.</div>
+       <div className='w-1/2 flex flex-col gap-8 justify-center px-14 py-16 border border-[#262626] max-md:w-full max-md:px-5 max-md:py-10'>
+              <div className='text-2xl text-[#D8FF99] max-md:text-lg'>Valcify is poised to redefine how tourism businesses manage their operations and engage with customers.</div>
+              <div className='text-[#E6E6E6] text-base font-light'>I remember Shreyansh sharing his idea with me while working as a consultant, and we discussed the challenges of workforce shortages in the tourism industry. I really liked the concept behind Valcify, and after testing the Consultancy, I see its immense potential.</div>
               <div className='flex gap-4 p-5 justify-between border-[#65656542] border rounded-xl'>
                 <div className='flex gap-4'>
-                  <div>
-                    <Image className='h-14 w-auto' width={100} height={100} alt='client-1' src={'/profile-1.png'}></Image>
-                  </div>
                   <div className='flex flex-col gap-1 justify-center'>
-                    <div className='text-base font-normal'>John Smith</div>
-                    <div className='text-sm text-[#E6E6E6] font-light'>CEO of Chic Boutique</div>
+                    <div className='text-base font-normal'>Mr. Razi Khan</div>
+                    <div className='text-sm text-[#E6E6E6] font-light'>CEO, ARK Tourism</div>
                   </div>
                 </div>
                 <div className='flex items-center max-md:hidden'>
-                  <Link target='_blank' href={'https://github.com/hetchawda007'}>
+                  <Link target='_blank' href={'https://www.arktourism.in/7'}>
                     <button className='bg-[#262626] px-4 py-3 rounded-xl hover:bg-[#3b3b3b]'>Visit Profile</button>
                   </Link>
                 </div>
@@ -228,20 +224,19 @@ export default function Home() {
             </div>
 
             <div className='w-1/2 flex flex-col gap-8 justify-center px-14 py-16 border border-[#262626] max-md:w-full max-md:px-5 max-md:py-10'>
-              <div className='text-2xl text-[#D8FF99] max-md:text-lg'>Working with valcify was a breeze.</div>
-              <div className='text-[#E6E6E6] text-base font-light'>They understood our vision for a mobile app that streamlined our food delivery service. The app they delivered exceeded our expectations, and our customers love the seamless ordering experience. valcify is a trusted partner we highly recommend.</div>
+              <div className='text-2xl text-[#D8FF99] max-md:text-lg'>Valcify provides great Free Consultancy and Direction for any business who wants to grow</div>
+              <div className='text-[#E6E6E6] text-base font-light'>I remember Shreyansh  sharing his idea with me while working as a consultant, and we discussed the challenges of workforce shortages in the tourism industry. Valcify expertise in AI-driven solutions and digital transformation helped us streamline operations and enhance customer engagement. Their innovative approach has significantly improved our efficiency, and I see immense potential in their ability to reshape the industry.</div>
               <div className='flex gap-4 p-5 justify-between border-[#65656542] border rounded-xl'>
                 <div className='flex gap-4'>
-                  <div>
-                    <Image className='h-14 w-auto' width={100} height={100} alt='client-1' src={'/profile-2.png'}></Image>
-                  </div>
                   <div className='flex flex-col gap-1 justify-center'>
-                    <div className='text-base font-normal'>Sarah Johnson</div>
-                    <div className='text-sm text-[#E6E6E6] font-light'>Founder of HungryBites.</div>
+                    <div className='text-base font-normal'>Mr. Bhagat Agarwal</div>
+                    <div className='text-sm text-[#E6E6E6] font-light'>CEO, MB Jewels</div>
+                    
                   </div>
+                  
                 </div>
                 <div className='flex items-center max-md:hidden'>
-                  <Link target='_blank' href={'https://github.com/hetchawda007'}>
+                  <Link target='_blank' href={'https://www.mbjewels.in/'}>
                     <button className='bg-[#262626] px-4 py-3 rounded-xl hover:bg-[#3b3b3b]'>Visit Profile</button>
                   </Link>
                 </div>
@@ -249,83 +244,17 @@ export default function Home() {
             </div>
 
             <div className='w-1/2 flex flex-col gap-8 justify-center px-14 py-16 border border-[#262626] max-md:w-full max-md:px-5 max-md:py-10'>
-              <div className='text-2xl text-[#D8FF99] max-md:text-lg'>valcify developed a comprehensive booking and reservation system for our event management company</div>
-              <div className='text-[#E6E6E6] text-base font-light'>Their attention to detail and commitment to delivering a user-friendly platform was evident throughout the project. The system has streamlined our operations and enhanced our clients&apos; event experiences.</div>
+              <div className='text-2xl text-[#D8FF99] max-md:text-lg'>Drishti AI is revolutionizing healthcare by providing fast and accurate AI-powered eye screening.</div>
+              <div className='text-[#E6E6E6] text-base font-light'>At Drishti AI, we needed a strong digital strategy to communicate our vision of revolutionizing eye health through AI. Valcify stepped in with a tailored approach, refining our brand positioning, enhancing our online presence, and helping us develop a seamless customer journey. Their expertise in AI-driven marketing and business consulting has been instrumental in increasing awareness and adoption of our technology.</div>
               <div className='flex gap-4 p-5 justify-between border-[#65656542] border rounded-xl'>
                 <div className='flex gap-4'>
-                  <div>
-                    <Image className='h-14 w-auto' width={100} height={100} alt='client-1' src={'/profile-3.png'}></Image>
-                  </div>
                   <div className='flex flex-col gap-1 justify-center'>
-                    <div className='text-base font-normal'>Mark Thompson</div>
-                    <div className='text-sm text-[#E6E6E6] font-light'>CEO of EventMasters</div>
+                    <div className='text-base font-normal'>Mr. Varij Srivastava</div>
+                    <div className='text-sm text-[#E6E6E6] font-light'>CMO, Drishti AI</div>
                   </div>
                 </div>
                 <div className='flex items-center max-md:hidden'>
-                  <Link target='_blank' href={'https://github.com/hetchawda007'}>
-                    <button className='bg-[#262626] px-4 py-3 rounded-xl hover:bg-[#3b3b3b]'>Visit Profile</button>
-                  </Link>
-                </div>
-              </div>
-            </div>
-
-            <div className='w-1/2 flex flex-col gap-8 justify-center px-14 py-16 border border-[#262626] max-md:w-full max-md:px-5 max-md:py-10'>
-              <div className='text-2xl text-[#D8FF99] max-md:text-lg'>ProTech Solutions turned to valcify to automate our workflow</div>
-              <div className='text-[#E6E6E6] text-base font-light'>They delivered an exceptional custom software solution. The system has significantly increased our productivity and reduced manual errors. valcify&apos;s expertise and professionalism have made them a trusted technology partner.</div>
-              <div className='flex gap-4 p-5 justify-between border-[#65656542] border rounded-xl'>
-                <div className='flex gap-4'>
-                  <div>
-                    <Image className='h-14 w-auto' width={100} height={100} alt='client-1' src={'/profile-4.png'}></Image>
-                  </div>
-                  <div className='flex flex-col gap-1 justify-center'>
-                    <div className='text-base font-normal'>Laura Adams</div>
-                    <div className='text-sm text-[#E6E6E6] font-light'>COO of ProTech Solutions.</div>
-                  </div>
-                </div>
-                <div className='flex items-center max-md:hidden'>
-                  <Link target='_blank' href={'https://github.com/hetchawda007'}>
-                    <button className='bg-[#262626] px-4 py-3 rounded-xl hover:bg-[#3b3b3b]'>Visit Profile</button>
-                  </Link>
-                </div>
-              </div>
-            </div>
-
-            <div className='w-1/2 flex flex-col gap-8 justify-center px-14 py-16 border border-[#262626] max-md:w-full max-md:px-5 max-md:py-10'>
-              <div className='text-2xl text-[#D8FF99] max-md:text-lg'>valcify designed and developed a captivating web portal for showcasing our real estate listings.</div>
-              <div className='text-[#E6E6E6] text-base font-light'>The platform is visually appealing and easy to navigate, allowing potential buyers to find their dream homes effortlessly. valcify&apos;s expertise in the real estate industry is unmatched.</div>
-              <div className='flex gap-4 p-5 justify-between border-[#65656542] border rounded-xl'>
-                <div className='flex gap-4'>
-                  <div>
-                    <Image className='h-14 w-auto' width={100} height={100} alt='client-1' src={'/profile-5.png'}></Image>
-                  </div>
-                  <div className='flex flex-col gap-1 justify-center'>
-                    <div className='text-base font-normal'>Michael Anderson</div>
-                    <div className='text-sm text-[#E6E6E6] font-light'>Founder of Dream Homes Realty.</div>
-                  </div>
-                </div>
-                <div className='flex items-center max-md:hidden'>
-                  <Link target='_blank' href={'https://github.com/hetchawda007'}>
-                    <button className='bg-[#262626] px-4 py-3 rounded-xl hover:bg-[#3b3b3b]'>Visit Profile</button>
-                  </Link>
-                </div>
-              </div>
-            </div>
-
-            <div className='w-1/2 flex flex-col gap-8 justify-center px-14 py-16 border border-[#262626] max-md:w-full max-md:px-5 max-md:py-10'>
-              <div className='text-2xl text-[#D8FF99] max-md:text-lg'>FitLife Tracker wanted a mobile app that tracked fitness activities and provided personalized workout plans.</div>
-              <div className='text-[#E6E6E6] text-base font-light'>Their team&apos;s expertise in web development and design resulted in a visually stunning and user-friendly e-commerce platform. Our online sales have skyrocketed, and we couldn&apos;t be happier.</div>
-              <div className='flex gap-4 p-5 justify-between border-[#65656542] border rounded-xl'>
-                <div className='flex gap-4'>
-                  <div>
-                    <Image className='h-14 w-auto' width={100} height={100} alt='client-1' src={'/profile-6.png'}></Image>
-                  </div>
-                  <div className='flex flex-col gap-1 justify-center'>
-                    <div className='text-base font-normal'>Emily Turner</div>
-                    <div className='text-sm text-[#E6E6E6] font-light'>CEO of FitLife Tracker</div>
-                  </div>
-                </div>
-                <div className='flex items-center max-md:hidden'>
-                  <Link target='_blank' href={'https://github.com/hetchawda007'}>
+                  <Link target='_blank' href={'https://drive.google.com/drive/folders/1HariraF9whO--821cFFy3hXq8Gp6l2hO?usp=sharing'}>
                     <button className='bg-[#262626] px-4 py-3 rounded-xl hover:bg-[#3b3b3b]'>Visit Profile</button>
                   </Link>
                 </div>
