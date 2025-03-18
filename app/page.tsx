@@ -85,22 +85,71 @@ export default function Home() {
           >
             <Marquee pauseOnHover gradient gradientColor='#1A1A1A' delay={2.5} speed={100} className='flex items-center'>
               <div className='mx-10 cursor-pointer'>
-                <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='zapier' src={'/zapier.png'}></Image>
+                <Image 
+                  className='h-20 w-auto max-md:h-10' 
+                  height={100} 
+                  width={100} 
+                  alt='zapier' 
+                  src={'/zapier.png'}
+                  priority={true}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                ></Image>
               </div>
               <div className='mx-10 cursor-pointer'>
-                <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='spotiy' src={'/spotify.png'}></Image>
+                <Image 
+                  className='h-20 w-auto max-md:h-10' 
+                  height={100} 
+                  width={100} 
+                  alt='spotiy' 
+                  src={'/spotify.png'}
+                  priority={true}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                ></Image>
               </div>
               <div className='mx-10 cursor-pointer'>
-                <Image className='h-20 w-auto max-md:h-10' property='' height={100} width={100} alt='zoom' src={'/zoom.png'}></Image>
+                <Image 
+                  className='h-20 w-auto max-md:h-10' 
+                  property='' 
+                  height={100} 
+                  width={100} 
+                  alt='zoom' 
+                  src={'/zoom.png'}
+                  priority={true}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                ></Image>
               </div>
               <div className='mx-10 cursor-pointer'>
-                <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='slack' src={'/slack.png'}></Image>
+                <Image 
+                  className='h-20 w-auto max-md:h-10' 
+                  height={100} 
+                  width={100} 
+                  alt='slack' 
+                  src={'/slack.png'}
+                  priority={true}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                ></Image>
               </div>
               <div className='mx-10 cursor-pointer'>
-                <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='amazon' src={'/amazon.png'}></Image>
+                <Image 
+                  className='h-20 w-auto max-md:h-10' 
+                  height={100} 
+                  width={100} 
+                  alt='amazon' 
+                  src={'/amazon.png'}
+                  priority={true}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                ></Image>
               </div>
               <div className='mx-10 cursor-pointer'>
-                <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='adobe' src={'/adobe.png'}></Image>
+                <Image 
+                  className='h-20 w-auto max-md:h-10' 
+                  height={100} 
+                  width={100} 
+                  alt='adobe' 
+                  src={'/adobe.png'}
+                  priority={true}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                ></Image>
               </div>
             </Marquee>
           </motion.div>
@@ -112,22 +161,71 @@ export default function Home() {
             transition={{ duration: 1, delay: 3 }}
           >
             <div className='cursor-pointer w-1/2 p-5 flex items-center justify-center border border-[#262626]'>
-              <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='zapier' src={'/zapier.png'}></Image>
+              <Image 
+                className='h-20 w-auto max-md:h-10' 
+                height={100} 
+                width={100} 
+                alt='zapier' 
+                src={'/zapier.png'}
+                priority={true}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              ></Image>
             </div>
             <div className='cursor-pointer w-1/2 p-5 flex items-center justify-center border border-[#262626]'>
-              <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='spotiy' src={'/spotify.png'}></Image>
+              <Image 
+                className='h-20 w-auto max-md:h-10' 
+                height={100} 
+                width={100} 
+                alt='spotiy' 
+                src={'/spotify.png'}
+                priority={true}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              ></Image>
             </div>
             <div className='cursor-pointer w-1/2 p-5 flex items-center justify-center border border-[#262626]'>
-              <Image className='h-20 w-auto max-md:h-10' property='' height={100} width={100} alt='zoom' src={'/zoom.png'}></Image>
+              <Image 
+                className='h-20 w-auto max-md:h-10' 
+                property='' 
+                height={100} 
+                width={100} 
+                alt='zoom' 
+                src={'/zoom.png'}
+                priority={true}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              ></Image>
             </div>
             <div className='cursor-pointer w-1/2 p-5 flex items-center justify-center border border-[#262626]'>
-              <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='slack' src={'/slack.png'}></Image>
+              <Image 
+                className='h-20 w-auto max-md:h-10' 
+                height={100} 
+                width={100} 
+                alt='slack' 
+                src={'/slack.png'}
+                priority={true}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              ></Image>
             </div>
             <div className='cursor-pointer w-1/2 p-5 flex items-center justify-center border border-[#262626]'>
-              <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='amazon' src={'/amazon.png'}></Image>
+              <Image 
+                className='h-20 w-auto max-md:h-10' 
+                height={100} 
+                width={100} 
+                alt='amazon' 
+                src={'/amazon.png'}
+                priority={true}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              ></Image>
             </div>
             <div className='cursor-pointer w-1/2 p-5 flex items-center justify-center border border-[#262626]'>
-              <Image className='h-20 w-auto max-md:h-10' height={100} width={100} alt='adobe' src={'/adobe.png'}></Image>
+              <Image 
+                className='h-20 w-auto max-md:h-10' 
+                height={100} 
+                width={100} 
+                alt='adobe' 
+                src={'/adobe.png'}
+                priority={true}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              ></Image>
             </div>
           </motion.div>
 
