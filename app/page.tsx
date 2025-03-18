@@ -216,7 +216,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className='flex items-center max-md:hidden'>
-                  <Link target='_blank' href={'https://www.arktourism.in/7'}>
+                  <Link target='_blank' href={'https://www.arktourism.in/'}>
                     <button className='bg-[#262626] px-4 py-3 rounded-xl hover:bg-[#3b3b3b]'>Visit Profile</button>
                   </Link>
                 </div>
