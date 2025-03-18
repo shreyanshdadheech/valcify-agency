@@ -68,7 +68,7 @@ export default function Home() {
         </div>
 
         <div className='flex flex-col gap-5 my-10'>
-          <motion.div className=' border-[#65656542] border py-3 px-7 cursor-pointer text-center w-fit mx-auto rounded-3xl hover:bg-[#2625255d]'
+          <motion.div className='hidden border-[#65656542] border py-3 px-7 cursor-pointer text-center w-fit mx-auto rounded-3xl hover:bg-[#2625255d]'
             initial={{ opacity: 0, }}
             animate={{ opacity: 1, }}
             exit={{ opacity: 0, }}
