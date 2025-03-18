@@ -1,8 +1,9 @@
 {
-  "rewrites": [
+  "version": 2,
+  "builds": [
     {
-      "source": "/:path*",
-      "destination": "/index"
+      "src": "next.config.mjs",
+      "use": "@vercel/next"
     }
   ],
   "routes": [

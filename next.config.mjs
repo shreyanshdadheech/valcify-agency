@@ -1,9 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     images: {
-        unoptimized: true
+        unoptimized: true,
+        remotePatterns: [
+            {
+                protocol: 'https',
+                hostname: '**',
+            },
+        ],
     },
-    trailingSlash: true, // Helps with some static export issues
+    trailingSlash: true,
 };
 
 export default nextConfig;
